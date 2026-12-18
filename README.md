@@ -1,7 +1,7 @@
 > **Boop** is an Android fork of [NOOP](https://github.com/ryanbr/noop) with a darker dot-matrix look and extra
 > features: a daily weight tracker (with weigh-in from a photo), Wim Hof breathing with heart-rate traces, a
 > tap-tile journal with written reflections, a Skin tab with encrypted daily selfies, an app lock, a more
-> reliable Coach morning brief, and a battery-pack charge ring. The Android app is in ndroid/; the Swift
+> reliable Coach morning brief, and a battery-pack charge ring. The Android app is in `android/`; the Swift
 > apps are unchanged from NOOP. Same licence as NOOP (PolyForm Noncommercial 1.0.0): free to use, change and
 > share for non-commercial purposes, with the copyright notice kept. Not affiliated with WHOOP.
 <p align="center">

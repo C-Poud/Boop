@@ -1,56 +1,43 @@
-> **Boop** is an Android fork of [NOOP](https://github.com/ryanbr/noop) with a darker dot-matrix look and extra
-> features: a daily weight tracker (with weigh-in from a photo), Wim Hof breathing with heart-rate traces, a
-> tap-tile journal with written reflections, a Skin tab with encrypted daily selfies, an app lock, a more
-> reliable Coach morning brief, and a battery-pack charge ring. The Android app is in `android/`; the Swift
-> apps are unchanged from NOOP. Same licence as NOOP (PolyForm Noncommercial 1.0.0): free to use, change and
-> share for non-commercial purposes, with the copyright notice kept. Not affiliated with WHOOP.
 <p align="center">
-  <img src="docs/assets/logo-v3.png" alt="NOOP" width="72">
+  <img src="docs/assets/boop/boop-logo.png" alt="Boop" width="88">
 </p>
 
-<h1 align="center">NOOP</h1>
+<h1 align="center">Boop</h1>
 
-<p align="center"><b>Your strap. Your data. Your machine. Offline, on-device, no cloud.</b></p>
+<p align="center"><b>Your strap. Your data. Your phone. Offline, on-device, no cloud.</b></p>
 
-<p align="center"><sub>Now in the all-new <b>Liquid Metal</b> design: one living look across iPhone, Android and Mac.</sub></p>
+<p align="center"><sub>An Android fork of <a href="https://github.com/ryanbr/noop">NOOP</a> with a dark dot-matrix look and extra trackers.</sub></p>
 
 <p align="center">
-  <img alt="Platforms" src="https://img.shields.io/badge/platforms-macOS%20%C2%B7%20Android%20%C2%B7%20iOS-E8B84B?style=flat-square">
-  <img alt="Local first" src="https://img.shields.io/badge/local-first-E8B84B?style=flat-square">
-  <img alt="Account free" src="https://img.shields.io/badge/account-free-C8902F?style=flat-square">
+  <img alt="Platform" src="https://img.shields.io/badge/platform-Android-3DDC84?style=flat-square">
+  <img alt="Local first" src="https://img.shields.io/badge/local-first-5FD3B0?style=flat-square">
+  <img alt="Account free" src="https://img.shields.io/badge/account-free-7FA8F0?style=flat-square">
   <img alt="WHOOP 4 and 5" src="https://img.shields.io/badge/works%20with-WHOOP%204.0%20%26%205.0-6B737B?style=flat-square">
   <a href="LICENSE"><img alt="License: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-6B737B?style=flat-square"></a>
-  <a href="https://www.reddit.com/r/NoopBand/"><img alt="Community: r/NoopBand" src="https://img.shields.io/badge/community-r%2FNoopBand-E8B84B?style=flat-square&logo=reddit&logoColor=white"></a>
-  <a href="https://discord.com/invite/wKgyqVdjrP"><img alt="Chat: Discord" src="https://img.shields.io/badge/chat-Discord-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ryanbr/noop/releases/latest"><img alt="Latest release" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fryanbr%2Fnoop%2Fmain%2Fdocs%2Fstats%2Frelease.json&style=flat-square"></a>
-  <a href="https://github.com/ryanbr/noop/stargazers"><img alt="Stars" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fryanbr%2Fnoop%2Fmain%2Fdocs%2Fstats%2Fstars.json&style=flat-square"></a>
-</p>
-
-<p align="center">
-  <a href="#download">⬇&nbsp;Download</a> ·
-  <a href="https://github.com/ryanbr/noop/wiki/FAQ">❓&nbsp;FAQ</a> ·
-  <a href="https://discord.com/invite/wKgyqVdjrP">💬&nbsp;Discord</a> ·
-  <a href="https://www.reddit.com/r/NoopBand/">👽&nbsp;Reddit</a> ·
-  <a href="#features">Features</a> ·
-  <a href="docs/PROTOCOL.md">Protocol</a> ·
-  <a href="docs/RAW_DATA_CAPTURE.md">Raw data capture</a> ·
-</p>
-
-<p align="center">
-  <a href="https://github.com/ryanbr/noop/releases/latest"><img src="docs/assets/hero-v8.jpg" alt="NOOP in the new Liquid Metal design, on iPhone, Mac and Android" width="820"></a>
-</p>
-
-<p align="center">
-  <img src="docs/assets/shot-ios-today.png" alt="Today on iPhone" width="218">
+  <img src="docs/assets/boop/today.png" alt="Today: Charge, Effort and Rest as dot-matrix spheres" width="218">
   &nbsp;&nbsp;
-  <img src="docs/assets/shot-android-today.png" alt="Today on Android" width="218">
+  <img src="docs/assets/boop/sleep.png" alt="Sleep: last night's score, times and stages" width="218">
   &nbsp;&nbsp;
-  <img src="docs/assets/shot-android-trend.png" alt="A metric's own trend on Android" width="218">
+  <img src="docs/assets/boop/trends.png" alt="Trends: a week of Effort" width="218">
 </p>
-<p align="center"><sub>The all-new <b>Liquid Metal</b> look: living liquid scores, a sky that moves with your day, rebuilt on every screen. The same Today on iPhone and Android, and a metric&rsquo;s own trend. One design across iPhone, Android &amp; Mac.</sub></p>
+<p align="center">
+  <img src="docs/assets/boop/journal.png" alt="Journal: tap tiles for Yes or No" width="218">
+  &nbsp;&nbsp;
+  <img src="docs/assets/boop/wim-hof.png" alt="Wim Hof breathing setup" width="218">
+  &nbsp;&nbsp;
+  <img src="docs/assets/boop/skin.png" alt="Skin: daily encrypted selfies" width="218">
+</p>
+<p align="center"><sub>Today, Sleep, Trends, the tap-tile Journal, Wim Hof breathing and the Skin tab. Screenshots are from the Demo build with sample data.</sub></p>
+
+> **What Boop adds to NOOP:** a daily weight tracker (with weigh-in from a photo), Wim Hof breathing with
+> heart-rate traces, a tap-tile journal with written reflections, a Skin tab with encrypted daily selfies, an
+> app lock, a more reliable Coach morning brief, and a battery-pack charge ring. The Android app is in
+> `android/`; the Swift apps are unchanged from NOOP. Same licence as NOOP (PolyForm Noncommercial 1.0.0):
+> free to use, change and share for non-commercial purposes, with the copyright notice kept. Not affiliated
+> with WHOOP. Everything below this line is NOOP's own README.
 
 ---
 

@@ -43,7 +43,11 @@
 
 ## Get Boop
 
-There is no pre-built Boop download yet, so you build the APK yourself (about ten minutes the first time):
+**Download:** grab the latest `Boop-NN.apk` from [**Releases**](https://github.com/C-Poud/Boop/releases/latest),
+open it on your phone and allow "install unknown apps" when asked. Needs Android 8 or newer. It installs as
+its own app, beside the official NOOP app.
+
+**Or build it yourself** (about ten minutes the first time):
 
 1. Install **JDK 17** and the **Android SDK** (Android Studio gives you both).
 2. Clone this repo and build:

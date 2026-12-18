@@ -3,3 +3,6 @@
 
 # Test fixtures keep their exact bytes (some test CRLF parsing)
 *.csv -text
+# Windows scripts always check out with CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf

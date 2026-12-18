@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_weight">Weight</string>
+    <string name="nav_skin">Skin</string>
+    <string name="today_section_sleep">Sleep</string>
+</resources>

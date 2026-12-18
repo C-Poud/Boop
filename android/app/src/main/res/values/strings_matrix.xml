@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Labels added by the Matrix redesign (Trends sections, range control, Sleep header). English source;
+     other locales fall back to these until translated. -->
+<resources>
+    <string name="matrix_previous_period">Previous period</string>
+    <string name="matrix_next_period">Next period</string>
+    <string name="matrix_previous_night">Previous night</string>
+    <string name="matrix_next_night">Next night</string>
+    <string name="matrix_section_activity">Activity</string>
+    <string name="matrix_section_recovery">Recovery</string>
+    <string name="matrix_section_sleep">Sleep</string>
+    <string name="matrix_section_load">Load</string>
+    <string name="matrix_metric_calories">Calories</string>
+    <string name="matrix_metric_steps">Steps</string>
+    <string name="matrix_metric_time_asleep">Time asleep</string>
+    <string name="matrix_metric_respiration">Respiration</string>
+    <string name="matrix_no_readings_period">No readings in this period</string>
+    <string name="matrix_range_7_day">7 Day</string>
+    <string name="matrix_range_month">Month</string>
+    <string name="matrix_range_6_month">6 Month</string>
+    <string name="matrix_period_week">Week</string>
+    <string name="matrix_period_month">Month</string>
+    <string name="matrix_period_6_months">6 months</string>
+    <string name="matrix_vs_last_week">vs last week</string>
+    <string name="matrix_vs_last_month">vs last month</string>
+    <string name="matrix_vs_previous_6_months">vs previous 6 months</string>
+    <string name="matrix_rest">Rest</string>
+</resources>

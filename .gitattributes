@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Test fixtures keep their exact bytes (some test CRLF parsing)
+*.csv -text

@@ -2080,7 +2080,7 @@ fun TodayScreen(
     }
 }
 
-/**
+/*
  * The accent quick-action "+" in the Today header's top-right. Moved off the bottom bar (now four clean
  * tabs) to balance the header and open the existing quick-action sheet. A small CONTAINED accent disc,  * the accented primary among an otherwise-neutral icon set, ~36dp, no float and no glow: a flat reset-blue
  * accent fill with a hairline rim, the "+" glyph in crisp white. Mirrors the iOS quick-action + (a glyph on
@@ -3622,7 +3622,7 @@ internal fun showsHrOnlyNote(
     return source?.sleepHrOnly == true && (hrv == null || rhr == null)
 }
 
-/** The three hero vitals as README metric rows, HRV (teal) · Resting HR (rose) · Respiratory (blue).
+/* The three hero vitals as README metric rows, HRV (teal) · Resting HR (rose) · Respiratory (blue).
  *  Reads PER-FIELD today-first with a recovery-INDEPENDENT vitals carry ([vitalsDay]) as the fallback
  *  (#543 follow-up), so a night whose recovery was nulled post-update still shows its OWN preserved HRV /
  *  RHR / respiratory rather than an older recovery-scored day's numbers (or "No Data"). This aligns the

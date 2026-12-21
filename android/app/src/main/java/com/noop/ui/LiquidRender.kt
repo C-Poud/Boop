@@ -68,7 +68,7 @@ object LiquidRender {
     // static field) is not accepted there. A plain `val` computes it once at class-load, which is fine.
     private val RAD2DEG = 180.0 / Math.PI
 
-    /**
+    /*
      * A circular vessel of liquid filled to `sim.level`, tinted, with parallax slosh, a light
      * band that follows tilt, surface glints, flake and droplets. Draws onto the receiver DrawScope.
      */
@@ -267,7 +267,7 @@ object LiquidRender {
         drawPath(well, color = tint.copy(alpha = 0.22f), style = Stroke(width = 1.25f))
     }
 
-    /** A horizontal capsule tube filled to `frac`; tilt pushes the liquid along it. */
+    /* A horizontal capsule tube filled to `frac`; tilt pushes the liquid along it. */
     /** Matrix theme: the tube renders as a dotted band filled to [frac]. */
     fun DrawScope.tube(size: Size, sim: LiquidSim, now: Double, frac: Double, tint: Color) {
         with(DotMatrix) { dotBand(frac, tint, Palette.textPrimary.copy(alpha = 0.14f)) }

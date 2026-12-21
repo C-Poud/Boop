@@ -77,7 +77,7 @@ import kotlinx.coroutines.withContext
 import java.util.TimeZone
 import kotlin.math.roundToInt
 
-/**
+/*
  * The single app-wide view model. Holds the BLE client and the Room-backed
  * repository, re-publishes the BLE [LiveState], maintains a spike-filtered/smoothed
  * BPM for the big read-outs, and runs the on-device illness watch over cached
@@ -3111,7 +3111,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
      *  AutomationsView "Test action" calling model.runMacAction directly. */
     fun testDoubleTapAction() = runDoubleTapAction(_doubleTapAction.value)
 
-    /**
+    /*
      * Dispatch the double-tap action when the strap reports a FRESH double-tap. The BLE client already
      * surfaces the gesture as [LiveState.lastEvent] = "DOUBLE_TAP(14)" (WhoopBleClient onInbound) — it
      * does NOT change the decode; this just consumes the event it already publishes. Debounced on the

@@ -291,7 +291,8 @@ fun SectionHeader(
             }
         }
         // Matrix theme: section titles are uppercase, wide-spaced and regular weight.
-        Text(title.uppercase(), style = NoopType.title2.copy(fontWeight = FontWeight.Normal, fontSize = 17.sp, letterSpacing = 2.5.sp), color = Palette.textPrimary)
+        @Suppress("NAME_SHADOWING") val title = title.uppercase()
+        Text(title, style = NoopType.title2.copy(fontWeight = FontWeight.Normal, fontSize = 17.sp, letterSpacing = 2.5.sp), color = Palette.textPrimary)
     }
 }
 

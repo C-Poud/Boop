@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="today_section_sleep">Schlaf</string>
+    <string name="today_vital_breathing">Atmung</string>
+    <string name="today_battery_with_pack">%1$s, Akkupack %2$d %%</string>
+    <string name="today_a11y_status_detail">%1$s. %2$s</string>
+</resources>

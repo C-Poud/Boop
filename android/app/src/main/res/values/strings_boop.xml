@@ -3,4 +3,9 @@
     <string name="nav_weight">Weight</string>
     <string name="nav_skin">Skin</string>
     <string name="today_section_sleep">Sleep</string>
+    <string name="today_vital_breathing">Breathing</string>
+    <!-- Strap battery label, then the clipped-on battery pack's charge. -->
+    <string name="today_battery_with_pack">%1$s, battery pack %2$d%%</string>
+    <!-- Screen-reader text: a status word, then its detail sentence. -->
+    <string name="today_a11y_status_detail">%1$s. %2$s</string>
 </resources>

@@ -2828,7 +2828,7 @@ private fun LiquidBatteryRing(batteryPct: Double?, isRing: Boolean, onClick: () 
     val interaction = remember { MutableInteractionSource() }
     val label = (batteryPct?.let {
         uiString(if (isRing) R.string.today_ring_battery_percent else R.string.today_strap_battery_percent, it.roundToInt())
-    } ?: uiString(R.string.today_strap_battery)) + (packPct?.let { ", battery pack $it%" } ?: "")
+    } ?: uiString(R.string.today_strap_battery)) .let { base -> packPct?.let { uiString(R.string.today_battery_with_pack, base, it) } ?: base }
     Box(
         modifier = Modifier
             .size(HeaderClusterControl)
@@ -3041,7 +3041,7 @@ private fun ScoreHeroRow(
     val stillHero = rememberReduceMotion()
     var heroIn by remember { mutableStateOf(stillHero) }
     LaunchedEffect(Unit) { heroIn = true }
-    val sphereAlpha by animateFloatAsState(if (heroIn) 1f else 0f, tween(durationMillis = 700), label = "matrixSphere")
+    val sphereAlpha by animateFloatAsState(if (heroIn) 1f else 0f, tween(durationMillis = 700))
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -3135,7 +3135,6 @@ private fun MatrixHeroMetric(
     val shown by animateFloatAsState(
         targetValue = if (entered) (fraction ?: 0.0).toFloat() else 0f,
         animationSpec = tween(durationMillis = 900, easing = FastOutSlowInEasing),
-        label = "matrixBand",
     )
     Column(
         modifier = Modifier
@@ -3480,6 +3479,7 @@ private fun SynthesisHeroCard(
     } else {
         synthesisDetail(day)
     }
+    val statusDetail = uiString(R.string.today_a11y_status_detail, status, detail)
     val readTap = remember { MutableInteractionSource() }
     Text(
         detail,
@@ -3494,7 +3494,7 @@ private fun SynthesisHeroCard(
                 onClick = onOpenReadiness,
             )
             .padding(horizontal = 4.dp)
-            .semantics { contentDescription = "$status. $detail" },
+            .semantics { contentDescription = statusDetail },
     )
 }
 
@@ -3649,8 +3649,8 @@ private fun VitalTile(
         Row(verticalAlignment = Alignment.Bottom) {
             Text(value ?: "—", style = NoopType.number(24f, weight = FontWeight.Light),
                 color = if (value != null) Palette.textPrimary else Palette.textTertiary, maxLines = 1)
-            if (value != null) Text(" $unit", style = NoopType.caption, color = Palette.textTertiary,
-                modifier = Modifier.padding(bottom = 3.dp), maxLines = 1)
+            if (value != null) Text(unit, style = NoopType.caption, color = Palette.textTertiary,
+                modifier = Modifier.padding(start = 3.dp, bottom = 3.dp), maxLines = 1)
         }
         Canvas(modifier = Modifier.fillMaxWidth().height(20.dp)) {
             with(DotMatrix) { miniBars(week, tint, Palette.textPrimary.copy(alpha = 0.14f), reveal = reveal) }
@@ -3718,13 +3718,13 @@ private fun HeroMetricRows(
                     modifier = Modifier.weight(1f),
                 )
                 VitalTile(
-                    label = "Resting HR", value = rhr?.toString(), unit = "bpm",
+                    label = uiString(R.string.l10n_today_screen_resting_hr_26677094), value = rhr?.toString(), unit = "bpm",
                     week = week { it.restingHr?.toDouble() }, tint = Palette.metricRose,
                     onClick = { dashboardCardMetricKey(DashboardCard.RESTING_HR)?.let(onOpenMetric) },
                     modifier = Modifier.weight(1f),
                 )
                 VitalTile(
-                    label = "Breathing", value = resp?.let { String.format(Locale.getDefault(), "%.1f", it) }, unit = "/min",
+                    label = uiString(R.string.today_vital_breathing), value = resp?.let { String.format(Locale.getDefault(), "%.1f", it) }, unit = "/min",
                     week = week { it.respRateBpm }, tint = Palette.accent,
                     onClick = { dashboardCardMetricKey(DashboardCard.RESPIRATORY)?.let(onOpenMetric) },
                     modifier = Modifier.weight(1f),

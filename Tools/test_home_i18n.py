@@ -98,6 +98,8 @@ ANDROID_INDIRECT_NON_UI_LITERALS = {
     "stress", "fitnessAge", "vo2max", "vitality", "skinTemp", "sleep", "hydration", "coupled",
     "coach", "stepsAverage30",
     "today.dashboardCards", "yrs", "kcal", "",
+    # Boop: one-time flag for the leaner default card set.
+    "today.dashboardCards.leanSeeded",
 }
 
 # Confirmed runtime copy that reaches Today through variables, lambdas, model fields or accessibility
@@ -121,6 +123,8 @@ ANDROID_HELPER_NON_UI_LITERALS = {
     "hero", "liveSession", "synthesis", "keyMetrics", "workouts", "heartRate",
     "recoveryVitals", "yourCards", "menstrualCycle", "journal", "addedCards",
     "today.sectionOrder", "today.hiddenSections",
+    # Boop: the Sleep section id and its one-time layout-seeding flags.
+    "sleep", "today.leanSeeded", "today.leanSeeded.v2", "today.layoutSeeded.v3", "today.sleepPlaced",
     # TodayScoring parse/default formats.
     "9999-12-31", "d MMM", "24h", "12h", "6h", "3h", "1h",
     "<1m", "${secs / 60}m", "${secs / 3600}h", "${secs / 86_400}d",
